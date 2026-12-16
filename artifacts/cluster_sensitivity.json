@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "script": "src/cluster_sensitivity.py",
+    "seed": 42,
+    "n_boot": 2000,
+    "run_command": "py -3.12 src/cluster_sensitivity.py",
+    "resampling_unit": "incident cluster (all test filings of an incident retained)",
+    "n_test_rows": 9485,
+    "n_test_clusters": 7469,
+    "n_test_rows_in_multi_row_incidents": 3905
+  },
+  "severity_tuned": {
+    "metric": "macro-F1",
+    "mlp_minus_hgb": {
+      "point": 0.0018616751416500321,
+      "row_ci95": [
+        -0.006021062023565277,
+        0.009841608936110077
+      ],
+      "cluster_ci95": [
+        -0.006879658274193745,
+        0.010664570719024019
+      ],
+      "n_clusters": 7469,
+      "rows_in_multi_row_incidents": 3905
+    },
+    "hgb_macroF1": 0.5054165624635628,
+    "mlp_macroF1": 0.5072782376052128
+  },
+  "operator_gap": {
+    "hgb": {
+      "slice_macroF1": {
+        "UP": 0.4961,
+        "BNSF": 0.5246,
+        "CSX": 0.4585,
+        "NS": 0.4636,
+        "OTHER": 0.5095
+      },
+      "gap_point": 0.0662,
+      "gap_cluster_ci95": [
+        0.04133203093443484,
+        0.11297837683295596
+      ],
+      "best": "BNSF",
+      "worst": "CSX"
+    },
+    "mlp_multitask": {
+      "slice_macroF1": {
+        "UP": 0.4985,
+        "BNSF": 0.5246,
+        "CSX": 0.4397,
+        "NS": 0.4628,
+        "OTHER": 0.5267
+      },
+      "gap_point": 0.087,
+      "gap_cluster_ci95": [
+        0.06048161672990081,
+        0.13189555707851142
+      ],
+      "best": "OTHER",
+      "worst": "CSX"
+    }
+  },
+  "cause_group_stack": {
+    "metric": "macro-F1",
+    "stack_minus_sparse": {
+      "point": 0.0337986331612653,
+      "row_ci95": [
+        0.021488189479563304,
+        0.04640874574393383
+      ],
+      "cluster_ci95": [
+        0.01942728311161556,
+        0.05015109557422989
+      ],
+      "n_clusters": 7469,
+      "rows_in_multi_row_incidents": 3903
+    },
+    "stack_minus_sparse_accuracy": {
+      "point": 0.010122311261071326
+    },
+    "sparse_macroF1": 0.6115268723945257,
+    "stack_macroF1": 0.645325505555791,
+    "n_rows": 9484
+  }
+}

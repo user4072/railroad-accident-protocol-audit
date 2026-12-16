@@ -1,0 +1,27 @@
+{
+  "variant": "full",
+  "features": "tab186+embbag-top128+entities",
+  "pool": "attn",
+  "dedup_train": true,
+  "epochs_run": 43,
+  "val": {
+    "cause_acc": 0.7277569540343263,
+    "cause_macroF1": 0.6426649074953487,
+    "cause_balAcc": 0.653981492910481,
+    "cause_ece": 0.17166873982588104,
+    "derail_acc": 0.8469126060366936,
+    "derail_F1": 0.8694920955264043,
+    "track_cause_acc": 0.8759124087591241,
+    "track_cause_F1": 0.6988989947343226
+  },
+  "test": {
+    "cause_acc": 0.7119358920286799,
+    "cause_macroF1": 0.596718357879527,
+    "cause_balAcc": 0.6207130397469378,
+    "cause_ece": 0.18723767513164935,
+    "derail_acc": 0.8386756642766765,
+    "derail_F1": 0.8579387186629527,
+    "track_cause_acc": 0.886229439055251,
+    "track_cause_F1": 0.7003610108303249
+  }
+}

@@ -1,0 +1,64 @@
+{
+ "meta": {
+  "script": "src/severity_equivalence.py",
+  "seeds": [
+   42,
+   7,
+   123,
+   2024,
+   31
+  ],
+  "margin": 0.01,
+  "df": 4,
+  "run_command": "py -3.12 src/severity_equivalence.py"
+ },
+ "hgb_tuned_macroF1": 0.5054165624635628,
+ "hgb_config": "HistGradientBoostingClassifier(max_iter=400, learning_rate=0.05, five seeds); hgb_tuned_macroF1 uses seed-averaged probabilities as in Section 4.2",
+ "hgb_seed_mean_tuned_macroF1": 0.49818227756067107,
+ "mlp_seedavg_tuned_macroF1": 0.5072782376052128,
+ "per_seed": [
+  {
+   "seed": 42,
+   "mlp_tuned_macroF1": 0.5051093704040918,
+   "hgb_tuned_macroF1": 0.49969480592761945,
+   "diff": 0.005414564476472317
+  },
+  {
+   "seed": 7,
+   "mlp_tuned_macroF1": 0.5002530622611566,
+   "hgb_tuned_macroF1": 0.49828763550400906,
+   "diff": 0.001965426757147559
+  },
+  {
+   "seed": 123,
+   "mlp_tuned_macroF1": 0.49737802310823104,
+   "hgb_tuned_macroF1": 0.49847211742986275,
+   "diff": -0.0010940943216317112
+  },
+  {
+   "seed": 2024,
+   "mlp_tuned_macroF1": 0.5048294678380251,
+   "hgb_tuned_macroF1": 0.5036930543265251,
+   "diff": 0.0011364135114999563
+  },
+  {
+   "seed": 31,
+   "mlp_tuned_macroF1": 0.5062429801991997,
+   "hgb_tuned_macroF1": 0.490763774615339,
+   "diff": 0.015479205583860678
+  }
+ ],
+ "paired": {
+  "mean_diff": 0.00458030320146976,
+  "sd_diff": 0.006526461661608586,
+  "se": 0.0029187223855806055,
+  "ci95": [
+   -0.0035233692794067392,
+   0.01268397568234626
+  ],
+  "tost_p": 0.06844760719043104,
+  "tost_p_lower": 0.0037573224759749335,
+  "tost_p_upper": 0.06844760719043104,
+  "equivalent_at_margin_0.01": false
+ }
+}

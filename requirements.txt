@@ -1,0 +1,18 @@
+# FRA rail-safety ML project - pinned environment (Python 3.12)
+# torch cu129 wheel: pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cu129
+numpy==2.5.2
+pandas==3.0.5
+scipy==1.18.0
+scikit-learn==1.9.0
+xgboost==3.3.0
+torch==2.8.0+cu129
+matplotlib==3.11.1
+seaborn==0.13.2
+networkx==3.4.2
+pyarrow==20.0.0
+tqdm==4.70.0
+# added for the full pipeline
+transformers==4.55.2
+statsmodels>=0.14
+joblib>=1.4
+Pillow>=10

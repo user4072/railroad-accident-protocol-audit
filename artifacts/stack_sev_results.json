@@ -1,0 +1,28 @@
+{
+  "meta_val": {
+    "acc": 0.5895,
+    "macroF1": 0.4426,
+    "auprc": 0.5076
+  },
+  "meta_test": {
+    "acc": 0.5786,
+    "macroF1": 0.4317,
+    "auprc": 0.4999
+  },
+  "minus_hgb": {
+    "acc": 0.5792,
+    "macroF1": 0.4316
+  },
+  "minus_xgb": {
+    "acc": 0.5815,
+    "macroF1": 0.4369
+  },
+  "minus_mlp": {
+    "acc": 0.5789,
+    "macroF1": 0.4316
+  },
+  "minus_gnn": {
+    "acc": 0.5776,
+    "macroF1": 0.4148
+  }
+}

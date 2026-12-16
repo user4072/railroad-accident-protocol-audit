@@ -1,0 +1,604 @@
+{
+  "_partial_triage": {
+    "derail": {
+      "n_test": 9485,
+      "positive_rate_test": 0.521876647337902,
+      "models": {
+        "sparse_logreg": {
+          "accuracy": 0.8758039008961518,
+          "macroF1": 0.8742421549366527,
+          "binaryF1": 0.8882564978182508,
+          "AUROC": 0.9494659049146371,
+          "archived": {
+            "accuracy": 0.8758039008961518,
+            "F1_binary": 0.8882564978182508,
+            "AUROC": 0.9494659049146371
+          },
+          "reproduction_delta_vs_archived": {
+            "accuracy": 0.0,
+            "F1_binary": 0.0,
+            "AUROC": 0.0
+          }
+        },
+        "fused_hgb": {
+          "accuracy": 0.8624143384290985,
+          "macroF1": 0.8602140337355112,
+          "binaryF1": 0.877751756440281,
+          "AUROC": 0.9430908422705557,
+          "archived": {
+            "accuracy": 0.8624,
+            "F1_binary": 0.8778,
+            "AUROC": 0.9431
+          },
+          "reproduction_delta_vs_archived": {
+            "accuracy": 1.4338429098481598e-05,
+            "F1_binary": -4.824355971899674e-05,
+            "AUROC": -9.15772944432014e-06
+          }
+        },
+        "fused_xgb": {
+          "accuracy": 0.8571428571428571,
+          "macroF1": 0.8546751006577762,
+          "binaryF1": 0.8736125361440165,
+          "AUROC": 0.9422769035448199,
+          "archived": {
+            "accuracy": 0.8571,
+            "F1_binary": 0.8736,
+            "AUROC": 0.9423
+          },
+          "reproduction_delta_vs_archived": {
+            "accuracy": 4.285714285712228e-05,
+            "F1_binary": 1.2536144016417339e-05,
+            "AUROC": -2.309645518017156e-05
+          }
+        }
+      },
+      "model_bootstrap_ci95": {
+        "sparse_logreg": {
+          "accuracy_ci95": [
+            0.8689483394833949,
+            0.8824486030574591
+          ],
+          "macroF1_ci95": [
+            0.8671454127147006,
+            0.881023344016917
+          ],
+          "binaryF1_ci95": [
+            0.8818895293630451,
+            0.8947273570952575
+          ]
+        },
+        "fused_hgb": {
+          "accuracy_ci95": [
+            0.8557722720084344,
+            0.8693753294675803
+          ],
+          "macroF1_ci95": [
+            0.8534696850918582,
+            0.8671528254940071
+          ],
+          "binaryF1_ci95": [
+            0.8712807364156879,
+            0.8842187644221454
+          ]
+        },
+        "fused_xgb": {
+          "accuracy_ci95": [
+            0.8501845018450185,
+            0.8645229309435951
+          ],
+          "macroF1_ci95": [
+            0.8476514049586366,
+            0.8620842165126006
+          ],
+          "binaryF1_ci95": [
+            0.8669725849809821,
+            0.880192044209535
+          ]
+        }
+      },
+      "comparisons": {
+        "sparse_logreg_vs_fused_hgb": {
+          "delta_accuracy_point": 0.013389562467053251,
+          "delta_accuracy_ci95": [
+            0.007801792303637312,
+            0.019082762256193986
+          ],
+          "delta_accuracy_boot_mean": 0.01344169741697417,
+          "delta_macroF1_point": 0.014028121201141497,
+          "delta_macroF1_ci95": [
+            0.008352931738000339,
+            0.01985870628950356
+          ],
+          "delta_macroF1_boot_mean": 0.014085203167732228,
+          "delta_binaryF1_point": 0.01050474137796975,
+          "delta_binaryF1_ci95": [
+            0.0057199339912303,
+            0.015349023261936299
+          ],
+          "delta_accuracy_cluster_ci95": [
+            0.007224321802423217,
+            0.019610424749909046
+          ],
+          "delta_macroF1_cluster_ci95": [
+            0.007643106970553859,
+            0.02045615919520047
+          ],
+          "delta_binaryF1_cluster_ci95": [
+            0.005215259406352457,
+            0.015810847311984597
+          ]
+        },
+        "sparse_logreg_vs_fused_xgb": {
+          "delta_accuracy_point": 0.018661043753294693,
+          "delta_accuracy_ci95": [
+            0.013073273589878753,
+            0.024143384290985836
+          ],
+          "delta_accuracy_boot_mean": 0.01873932525039536,
+          "delta_macroF1_point": 0.019567054278876506,
+          "delta_macroF1_ci95": [
+            0.01385883416820568,
+            0.025318010946566653
+          ],
+          "delta_macroF1_boot_mean": 0.019650695022300234,
+          "delta_binaryF1_point": 0.014643961674234318,
+          "delta_binaryF1_ci95": [
+            0.010105145992614658,
+            0.019365972073104313
+          ],
+          "delta_accuracy_cluster_ci95": [
+            0.012405329735979586,
+            0.025022963992381134
+          ],
+          "delta_macroF1_cluster_ci95": [
+            0.013102113787548612,
+            0.026183819743090125
+          ],
+          "delta_binaryF1_cluster_ci95": [
+            0.009298500195748996,
+            0.020024624000220904
+          ]
+        },
+        "fused_hgb_vs_fused_xgb": {
+          "delta_accuracy_point": 0.005271481286241442,
+          "delta_accuracy_ci95": [
+            0.0014733790195044618,
+            0.009172377438060098
+          ],
+          "delta_accuracy_boot_mean": 0.00529762783342119,
+          "delta_macroF1_point": 0.005538933077735009,
+          "delta_macroF1_ci95": [
+            0.0015968359048968207,
+            0.009576557898531051
+          ],
+          "delta_macroF1_boot_mean": 0.005565491854568005,
+          "delta_binaryF1_point": 0.0041392202962645674,
+          "delta_binaryF1_ci95": [
+            0.0009336334718330813,
+            0.007386205584228822
+          ],
+          "delta_accuracy_cluster_ci95": [
+            0.0008367021013631072,
+            0.00956988116521185
+          ],
+          "delta_macroF1_cluster_ci95": [
+            0.0009459426459727777,
+            0.01002630618413409
+          ],
+          "delta_binaryF1_cluster_ci95": [
+            0.00036022449850150464,
+            0.007718845331235044
+          ]
+        }
+      },
+      "cluster_bootstrap": {
+        "n_test_rows": 9485,
+        "n_test_incidents": 7469,
+        "test_rows_in_multi_row_incidents": 3905,
+        "resampling_unit": "incident cluster (all filings of an incident kept together)",
+        "n_boot": 2000
+      }
+    },
+    "track_cause": {
+      "n_test": 9485,
+      "positive_rate_test": 0.1837638376383764,
+      "models": {
+        "sparse_logreg": {
+          "accuracy": 0.9114391143911439,
+          "macroF1": 0.8442037311636182,
+          "binaryF1": 0.7418561770129072,
+          "AUROC": 0.9461890815281645,
+          "archived": {
+            "accuracy": 0.9114391143911439,
+            "F1_binary": 0.7418561770129072,
+            "AUROC": 0.9461890815281645
+          },
+          "reproduction_delta_vs_archived": {
+            "accuracy": 0.0,
+            "F1_binary": 0.0,
+            "AUROC": 0.0
+          }
+        },
+        "fused_hgb": {
+          "accuracy": 0.8995255666842382,
+          "macroF1": 0.8261523549744156,
+          "binaryF1": 0.7132109539572675,
+          "AUROC": 0.9382229808631877,
+          "archived": {
+            "accuracy": 0.8995,
+            "F1_binary": 0.7132,
+            "AUROC": 0.9382
+          },
+          "reproduction_delta_vs_archived": {
+            "accuracy": 2.5566684238254034e-05,
+            "F1_binary": 1.0953957267578751e-05,
+            "AUROC": 2.2980863187638256e-05
+          }
+        },
+        "fused_xgb": {
+          "accuracy": 0.9031101739588825,
+          "macroF1": 0.8313129412516935,
+          "binaryF1": 0.7212617531088868,
+          "AUROC": 0.9433758208832674,
+          "archived": {
+            "accuracy": 0.9031,
+            "F1_binary": 0.7213,
+            "AUROC": 0.9434
+          },
+          "reproduction_delta_vs_archived": {
+            "accuracy": 1.0173958882475631e-05,
+            "F1_binary": -3.8246891113202786e-05,
+            "AUROC": -2.4179116732581107e-05
+          }
+        }
+      },
+      "model_bootstrap_ci95": {
+        "sparse_logreg": {
+          "accuracy_ci95": [
+            0.9053241960991039,
+            0.916921454928835
+          ],
+          "macroF1_ci95": [
+            0.8342501092378699,
+            0.8542472290539024
+          ],
+          "binaryF1_ci95": [
+            0.725111301369863,
+            0.759426561895101
+          ]
+        },
+        "fused_hgb": {
+          "accuracy_ci95": [
+            0.8933052187664734,
+            0.9054322614654717
+          ],
+          "macroF1_ci95": [
+            0.815552440118777,
+            0.8362867068256088
+          ],
+          "binaryF1_ci95": [
+            0.6954911516209845,
+            0.7305431793836402
+          ]
+        },
+        "fused_xgb": {
+          "accuracy_ci95": [
+            0.8969926199261993,
+            0.9088060094886663
+          ],
+          "macroF1_ci95": [
+            0.8210949327540114,
+            0.8412470367267214
+          ],
+          "binaryF1_ci95": [
+            0.7038470964635888,
+            0.7383558330999439
+          ]
+        }
+      },
+      "comparisons": {
+        "sparse_logreg_vs_fused_hgb": {
+          "delta_accuracy_point": 0.01191354770690567,
+          "delta_accuracy_ci95": [
+            0.006955719557195497,
+            0.01697416974169741
+          ],
+          "delta_accuracy_boot_mean": 0.011885767000527148,
+          "delta_macroF1_point": 0.018051376189202606,
+          "delta_macroF1_ci95": [
+            0.009422621300846864,
+            0.02617674049481831
+          ],
+          "delta_macroF1_boot_mean": 0.017998006282702126,
+          "delta_binaryF1_point": 0.028645223055639657,
+          "delta_binaryF1_ci95": [
+            0.014243068421810367,
+            0.04213169584745513
+          ],
+          "delta_accuracy_cluster_ci95": [
+            0.006734111818302152,
+            0.01728875665864189
+          ],
+          "delta_macroF1_cluster_ci95": [
+            0.009368066424973199,
+            0.027189097971506947
+          ],
+          "delta_binaryF1_cluster_ci95": [
+            0.01430338232454142,
+            0.043772373661473685
+          ]
+        },
+        "sparse_logreg_vs_fused_xgb": {
+          "delta_accuracy_point": 0.0083289404322614,
+          "delta_accuracy_ci95": [
+            0.003584607274644158,
+            0.013075909330521858
+          ],
+          "delta_accuracy_boot_mean": 0.00829235635213495,
+          "delta_macroF1_point": 0.012890789911924716,
+          "delta_macroF1_ci95": [
+            0.0044851015034402366,
+            0.021176982434277822
+          ],
+          "delta_macroF1_boot_mean": 0.012842797934173127,
+          "delta_binaryF1_point": 0.02059442390402033,
+          "delta_binaryF1_ci95": [
+            0.006570439254670951,
+            0.034292400492665666
+          ],
+          "delta_accuracy_cluster_ci95": [
+            0.0033658171508338967,
+            0.013461135573612103
+          ],
+          "delta_macroF1_cluster_ci95": [
+            0.0039038440932769756,
+            0.02161742453505039
+          ],
+          "delta_binaryF1_cluster_ci95": [
+            0.005816813621013458,
+            0.035203692307603326
+          ]
+        },
+        "fused_hgb_vs_fused_xgb": {
+          "delta_accuracy_point": -0.003584607274644269,
+          "delta_accuracy_ci95": [
+            -0.007274644175013112,
+            0.00021085925144970208
+          ],
+          "delta_accuracy_boot_mean": -0.003593410648392198,
+          "delta_macroF1_point": -0.00516058627727789,
+          "delta_macroF1_ci95": [
+            -0.011593707435339249,
+            0.0010800575822238084
+          ],
+          "delta_macroF1_boot_mean": -0.005155208348528995,
+          "delta_binaryF1_point": -0.008050799151619326,
+          "delta_binaryF1_ci95": [
+            -0.018662904879597382,
+            0.0024960796632530527
+          ],
+          "delta_accuracy_cluster_ci95": [
+            -0.007322300189560601,
+            0.00021090661880106263
+          ],
+          "delta_macroF1_cluster_ci95": [
+            -0.011391938572346804,
+            0.0013638146094445173
+          ],
+          "delta_binaryF1_cluster_ci95": [
+            -0.018283504874366682,
+            0.002752855057177806
+          ]
+        }
+      },
+      "cluster_bootstrap": {
+        "n_test_rows": 9485,
+        "n_test_incidents": 7469,
+        "test_rows_in_multi_row_incidents": 3905,
+        "resampling_unit": "incident cluster (all filings of an incident kept together)",
+        "n_boot": 2000
+      }
+    },
+    "human_cause": {
+      "n_test": 9485,
+      "positive_rate_test": 0.41518186610437535,
+      "models": {
+        "sparse_logreg": {
+          "accuracy": 0.8645229309435951,
+          "macroF1": 0.8583893287198323,
+          "binaryF1": 0.8289175875382772,
+          "AUROC": 0.933466431142965,
+          "archived": {
+            "accuracy": 0.8652,
+            "F1_binary": 0.8297,
+            "AUROC": 0.9337
+          },
+          "reproduction_delta_vs_archived": {
+            "accuracy": -0.0006770690564048554,
+            "F1_binary": -0.0007824124617228367,
+            "AUROC": -0.00023356885703496033
+          }
+        },
+        "fused_hgb": {
+          "accuracy": 0.8411175540326832,
+          "macroF1": 0.8325455689040155,
+          "binaryF1": 0.7946586728437117,
+          "AUROC": 0.9207038921198167,
+          "archived": {
+            "accuracy": 0.8411,
+            "F1_binary": 0.7947,
+            "AUROC": 0.9207
+          },
+          "reproduction_delta_vs_archived": {
+            "accuracy": 1.75540326832202e-05,
+            "F1_binary": -4.132715628824002e-05,
+            "AUROC": 3.892119816772954e-06
+          }
+        },
+        "fused_xgb": {
+          "accuracy": 0.841855561412757,
+          "macroF1": 0.83358091985215,
+          "binaryF1": 0.7964721845318861,
+          "AUROC": 0.923814253432256,
+          "archived": {
+            "accuracy": 0.8419,
+            "F1_binary": 0.7965,
+            "AUROC": 0.9238
+          },
+          "reproduction_delta_vs_archived": {
+            "accuracy": -4.443858724301197e-05,
+            "F1_binary": -2.7815468113923103e-05,
+            "AUROC": 1.4253432256028375e-05
+          }
+        }
+      },
+      "model_bootstrap_ci95": {
+        "sparse_logreg": {
+          "accuracy_ci95": [
+            0.8577754348972061,
+            0.8715893516078017
+          ],
+          "macroF1_ci95": [
+            0.8511329081799572,
+            0.8658282928507848
+          ],
+          "binaryF1_ci95": [
+            0.8195736134023973,
+            0.8382585319846048
+          ]
+        },
+        "fused_hgb": {
+          "accuracy_ci95": [
+            0.8337348444913021,
+            0.848603057459146
+          ],
+          "macroF1_ci95": [
+            0.8246840759585722,
+            0.8403812999062972
+          ],
+          "binaryF1_ci95": [
+            0.7842697627270969,
+            0.8049191313406057
+          ]
+        },
+        "fused_xgb": {
+          "accuracy_ci95": [
+            0.8343700579862942,
+            0.8491302055877702
+          ],
+          "macroF1_ci95": [
+            0.8256745717301988,
+            0.8412995010082495
+          ],
+          "binaryF1_ci95": [
+            0.7861660325685349,
+            0.8066959729216749
+          ]
+        }
+      },
+      "comparisons": {
+        "sparse_logreg_vs_fused_hgb": {
+          "delta_accuracy_point": 0.023405376910911935,
+          "delta_accuracy_ci95": [
+            0.01781497100685288,
+            0.029204006325777465
+          ],
+          "delta_accuracy_boot_mean": 0.023440853979968375,
+          "delta_macroF1_point": 0.02584375981581677,
+          "delta_macroF1_ci95": [
+            0.019805825146672753,
+            0.0319605541021252
+          ],
+          "delta_macroF1_boot_mean": 0.025886287863443193,
+          "delta_binaryF1_point": 0.034258914694565434,
+          "delta_binaryF1_ci95": [
+            0.02663084612038,
+            0.041751669508247324
+          ],
+          "delta_accuracy_cluster_ci95": [
+            0.016724797706434955,
+            0.030131085916131794
+          ],
+          "delta_macroF1_cluster_ci95": [
+            0.018729676592555665,
+            0.03300749265574362
+          ],
+          "delta_binaryF1_cluster_ci95": [
+            0.02532303480612707,
+            0.043436986701740364
+          ]
+        },
+        "sparse_logreg_vs_fused_xgb": {
+          "delta_accuracy_point": 0.022667369530838144,
+          "delta_accuracy_ci95": [
+            0.017079599367422312,
+            0.028149710068529288
+          ],
+          "delta_accuracy_boot_mean": 0.02268771744860306,
+          "delta_macroF1_point": 0.02480840886768232,
+          "delta_macroF1_ci95": [
+            0.019004210103042353,
+            0.030673128602808044
+          ],
+          "delta_macroF1_boot_mean": 0.02483231338854668,
+          "delta_binaryF1_point": 0.032445403006391094,
+          "delta_binaryF1_ci95": [
+            0.02519565463600445,
+            0.03992974418183899
+          ],
+          "delta_accuracy_cluster_ci95": [
+            0.015953134059116483,
+            0.02933260084040059
+          ],
+          "delta_macroF1_cluster_ci95": [
+            0.017627091362525056,
+            0.03183690103650512
+          ],
+          "delta_binaryF1_cluster_ci95": [
+            0.023422319560354652,
+            0.04121693358685783
+          ]
+        },
+        "fused_hgb_vs_fused_xgb": {
+          "delta_accuracy_point": -0.0007380073800737907,
+          "delta_accuracy_ci95": [
+            -0.00474696889826047,
+            0.003373748023194567
+          ],
+          "delta_accuracy_boot_mean": -0.0007531365313653149,
+          "delta_macroF1_point": -0.0010353509481344503,
+          "delta_macroF1_ci95": [
+            -0.005381020096495656,
+            0.0032883069078939223
+          ],
+          "delta_macroF1_boot_mean": -0.0010539744748965147,
+          "delta_binaryF1_point": -0.0018135116881743407,
+          "delta_binaryF1_ci95": [
+            -0.0072302383674551106,
+            0.003746197865910772
+          ],
+          "delta_accuracy_cluster_ci95": [
+            -0.005342220582728699,
+            0.004020770463564055
+          ],
+          "delta_macroF1_cluster_ci95": [
+            -0.0059477291937351795,
+            0.0040173292225741935
+          ],
+          "delta_binaryF1_cluster_ci95": [
+            -0.00810297731249647,
+            0.004459625980838312
+          ]
+        }
+      },
+      "cluster_bootstrap": {
+        "n_test_rows": 9485,
+        "n_test_incidents": 7469,
+        "test_rows_in_multi_row_incidents": 3905,
+        "resampling_unit": "incident cluster (all filings of an incident kept together)",
+        "n_boot": 2000
+      }
+    }
+  }
+}

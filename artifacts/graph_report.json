@@ -1,0 +1,9 @@
+{
+  "n_accident": 32099,
+  "n_railroad": 503,
+  "n_county": 2097,
+  "n_trackclass": 13,
+  "n_weather": 26,
+  "county_knn_edges": 10485,
+  "train_high_rate": 0.15463094898831575
+}

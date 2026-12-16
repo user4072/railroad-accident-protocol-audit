@@ -1,0 +1,55 @@
+{
+  "neural/severity/mlp100": {
+    "val": {
+      "acc": 0.5707,
+      "macroF1": 0.4585,
+      "auprc": 0.4874
+    },
+    "test": {
+      "acc": 0.5617,
+      "macroF1": 0.4457,
+      "auprc": 0.4853
+    },
+    "n_iter": 27
+  },
+  "neural/severity/mlp128x64x32": {
+    "val": {
+      "acc": 0.5705,
+      "macroF1": 0.4466,
+      "auprc": 0.4849
+    },
+    "test": {
+      "acc": 0.5685,
+      "macroF1": 0.4463,
+      "auprc": 0.4901
+    },
+    "n_iter": 18
+  },
+  "neural/cause_group/mlp128x64x32": {
+    "val": {
+      "acc": 0.5334,
+      "macroF1": 0.388,
+      "auprc": 0.4033
+    },
+    "test": {
+      "acc": 0.5401,
+      "macroF1": 0.3641,
+      "auprc": 0.3792
+    },
+    "n_iter": 23
+  },
+  "neural/st_hotspot/mlp64x32": {
+    "val": {
+      "acc": 0.9815,
+      "F1": 0.2192,
+      "AUROC": 0.8707,
+      "AUPRC": 0.3446
+    },
+    "test": {
+      "acc": 0.9805,
+      "F1": 0.241,
+      "AUROC": 0.8644,
+      "AUPRC": 0.3367
+    }
+  }
+}

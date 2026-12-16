@@ -1,0 +1,25 @@
+{
+  "variant": "full",
+  "features": "tab186+lsa256+entities",
+  "epochs_run": 14,
+  "val": {
+    "cause_acc": 0.7279542316038666,
+    "cause_macroF1": 0.6570923772036001,
+    "cause_balAcc": 0.7012619923393506,
+    "cause_ece": 0.09324891957852893,
+    "derail_acc": 0.8044979285855198,
+    "derail_F1": 0.8238222222222222,
+    "track_cause_acc": 0.882225290984415,
+    "track_cause_F1": 0.7257694074414331
+  },
+  "test": {
+    "cause_acc": 0.5804512863770561,
+    "cause_macroF1": 0.4873854335993479,
+    "cause_balAcc": 0.5269806543099229,
+    "cause_ece": 0.2361646152746823,
+    "derail_acc": 0.7062420919443273,
+    "derail_F1": 0.726809178270249,
+    "track_cause_acc": 0.8243357233234921,
+    "track_cause_F1": 0.5562067128396377
+  }
+}

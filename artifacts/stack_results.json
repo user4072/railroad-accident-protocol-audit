@@ -1,0 +1,33 @@
+{
+  "meta_val": {
+    "acc": 0.7762872361412507,
+    "macroF1": 0.6887972301984686
+  },
+  "meta_test": {
+    "acc": 0.7783635596794601,
+    "macroF1": 0.645325505555791
+  },
+  "n_base": 4,
+  "leave_one_out": {
+    "stack/full": {
+      "test_acc": 0.7784,
+      "test_F1": 0.6453
+    },
+    "stack/minus-logreg": {
+      "test_acc": 0.7655,
+      "test_F1": 0.6263
+    },
+    "stack/minus-hgb": {
+      "test_acc": 0.7775,
+      "test_F1": 0.6428
+    },
+    "stack/minus-xgb": {
+      "test_acc": 0.7764,
+      "test_F1": 0.6457
+    },
+    "stack/minus-gnn": {
+      "test_acc": 0.7752,
+      "test_F1": 0.6293
+    }
+  }
+}

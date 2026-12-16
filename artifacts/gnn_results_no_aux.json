@@ -1,0 +1,39 @@
+{
+  "variant": "no_aux",
+  "best_val_F1_train": 0.5021332658861154,
+  "epochs_run": 12,
+  "val": {
+    "macroF1": 0.5021332658861154,
+    "balAcc": 0.5133728123571248,
+    "mcc": 0.2390565522143058,
+    "logloss": 0.9561877250671387,
+    "auprc_macro": 0.4960635833247485,
+    "ece": 0.04159934662648455
+  },
+  "test": {
+    "macroF1": 0.49761131437220296,
+    "balAcc": 0.5108666500123863,
+    "mcc": 0.22770762527859476,
+    "logloss": 0.9423490166664124,
+    "auprc_macro": 0.4928600913276749,
+    "ece": 0.02533270267040151
+  },
+  "temperature": 1.2,
+  "test_calibrated": {
+    "logloss": 0.9427919983863831,
+    "ece": 0.036591574774331385
+  },
+  "relation_attention_mean": {
+    "operated_by_RR": 0.25470244884490967,
+    "occurs_in_County": 0.1951172947883606,
+    "has_track": 0.17959660291671753,
+    "under_weather": 0.18064665794372559,
+    "county_kNN_ctx": 0.18993696570396423
+  },
+  "counterfactual_track_upgrade_to_4": {
+    "n": 7378,
+    "mean_P_High_before": 0.16652627289295197,
+    "mean_P_High_after": 0.20989178121089935,
+    "mean_delta": 0.043365493416786194
+  }
+}

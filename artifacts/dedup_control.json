@@ -1,0 +1,140 @@
+{
+  "A_duplication_census": {
+    "normalization": "upper-case, non-alphanumerics to space, whitespace collapsed (text_features.clean of NARR1-15 concatenated)",
+    "n_records": 32099,
+    "n_unique_narratives": 24583,
+    "n_duplicated_rows": 7516,
+    "duplicate_group_size_histogram": {
+      "1": 24583,
+      "2": 3381,
+      "3": 179,
+      "4": 27,
+      "5": 6,
+      "6": 5,
+      "7": 2,
+      "8": 2,
+      "9": 1,
+      "10": 1
+    },
+    "test_rows_with_earlier_twin": 4,
+    "val_rows_with_earlier_twin": 2,
+    "train_rows_with_later_twin": 3775,
+    "test_rows_with_earlier_twin_pct": 0.0004,
+    "label_agreement_on_cross_split_pairs": {
+      "cause_group": {
+        "pairs": 8,
+        "agreement": 0.0,
+        "chance": 0.279
+      },
+      "accident_type": {
+        "pairs": 8,
+        "agreement": 0.375,
+        "chance": 0.3506
+      },
+      "severity": {
+        "pairs": 8,
+        "agreement": 0.5,
+        "chance": 0.4201
+      }
+    }
+  },
+  "C_constrained_flat": {
+    "n": 9464,
+    "top1": 0.2821,
+    "top3_within_mask": 0.4169,
+    "internal_inconsistency_vs_group_head": 0.0,
+    "ground_truth_structural_error": 0.393
+  },
+  "C_reference_points": {
+    "flat_top1": 0.3665,
+    "assembly_top1": 0.359,
+    "flat_internal_inconsistency": 0.184,
+    "assembly_internal_inconsistency": 0.062,
+    "flat_ground_truth_error": 0.271,
+    "assembly_ground_truth_error": 0.256,
+    "prior_corrected_top1": 0.403,
+    "prior_corrected_gt_error": 0.238
+  },
+  "D_label_mapping": {
+    "rule": "fine code = ACCAUSE, falling back to CAUSE when ACCAUSE is empty; group = first character of the fine code (FRA cause codes begin with the group letter); CAUSE2 is not used as a target; the single record with group 'Unknown' is dropped from all coding tasks",
+    "n_codes": 344,
+    "first_letter_rule_agreement": "344/344",
+    "row_level_group_agreement_group_from_code_vs_CAUSE_GROUP": 0.9992,
+    "per_group_code_counts": {
+      "E": 117,
+      "H": 103,
+      "M": 42,
+      "S": 17,
+      "T": 65
+    }
+  },
+  "B_duplicate_controlled": {
+    "derail_vs_rest": {
+      "full_test": {
+        "n": 9485,
+        "accuracy": 0.8758,
+        "F1": 0.8883,
+        "AUROC": 0.9495
+      },
+      "dedup_test": {
+        "n": 9481,
+        "accuracy": 0.8759,
+        "F1": 0.8883,
+        "AUROC": 0.9495
+      }
+    },
+    "track_cause_vs_rest": {
+      "full_test": {
+        "n": 9485,
+        "accuracy": 0.9114,
+        "F1": 0.7419,
+        "AUROC": 0.9462
+      },
+      "dedup_test": {
+        "n": 9481,
+        "accuracy": 0.9115,
+        "F1": 0.7421,
+        "AUROC": 0.9462
+      }
+    },
+    "human_cause_vs_rest": {
+      "full_test": {
+        "n": 9485,
+        "accuracy": 0.8645,
+        "F1": 0.8289,
+        "AUROC": 0.9335
+      },
+      "dedup_test": {
+        "n": 9481,
+        "accuracy": 0.8649,
+        "F1": 0.8294,
+        "AUROC": 0.9339
+      }
+    },
+    "cause_group_5way": {
+      "full_test": {
+        "n": 9484,
+        "accuracy": 0.7682,
+        "macroF1": 0.6115
+      },
+      "dedup_test": {
+        "n": 9480,
+        "accuracy": 0.7681,
+        "macroF1": 0.6115
+      }
+    },
+    "fine_code_344": {
+      "full_test": {
+        "n": 9464,
+        "top1": 0.3665,
+        "top3": 0.5519
+      },
+      "dedup_test": {
+        "n": 9460,
+        "top1": 0.3667,
+        "top3": 0.5521
+      },
+      "n_zero_shot_excluded": 20
+    }
+  }
+}

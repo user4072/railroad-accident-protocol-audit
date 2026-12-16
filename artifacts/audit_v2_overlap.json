@@ -1,0 +1,30 @@
+{
+ "meta": {
+  "script": "src/audit_v2_overlap.py",
+  "seed": 42,
+  "python": "3.12.4",
+  "numpy": "2.5.2",
+  "pandas": "3.0.5",
+  "sklearn": "1.9.0"
+ },
+ "shared_eval_n": 9481,
+ "shared_rows_inside_random_train": 7564,
+ "shared_rows_held_out_of_random_train": 1917,
+ "frac_in_sample": 0.7978,
+ "held_out_shared_n": 1917,
+ "held_out_label_space": [
+  "1",
+  "11",
+  "12",
+  "13",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9"
+ ],
+ "note": "The random-split cells of audit_v2.py are fitted on the pooled 80%, so this fraction of the shared evaluation rows is in-sample for them. The paired split effect is therefore an upper bound that includes memorisation; the cross-row-set effect computed on each cell's own held-out rows is the lower bound."
+}

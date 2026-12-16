@@ -1,0 +1,94 @@
+# Python / OS
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+
+# Local editor / agent state
+.zcode/
+.qoder-office-docx-locks/
+
+# Regenerated or large artifacts
+processed/
+logs/
+qa/
+out/
+tmp_pages/
+_backup_pre_review/
+bridgelall_papers/
+assets/*.geojson.tmp
+
+# Raw FRA extracts (public; see README)
+/RailIncidentData.csv
+/2023.csv
+/2024.csv
+
+# Internal review and development material
+Referee_Report.md
+Q1_REVIEW.md
+PUBLISHING_STATUS.md
+FINAL_STORY.md
+REVISION_DELIVERABLES.md
+PAPER_DRAFT.pre_trim.md
+highlights.txt
+tmp_*
+ms[0-9]*.txt
+docx_render.*
+Manuscript_word.pdf
+manuscript_extracted*
+supplementary_extracted*
+supplementary_build_pass*.log
+
+# LaTeX intermediates (PDFs are committed)
+*.aux
+*.log
+*.blg
+*.bbl
+*.synctex.gz
+
+# Old figure/abstract versions
+figures/*.png
+Graphical_Abstract_v2*.pptx
+Graphical_Abstract_v3.*
+Graphical_Abstract_v4.*
+
+# Scratch build helpers
+src/_apply_edits*.py
+src/_trim_figs.py
+figures/*.svg
+figures/F*.pdf
+figures/fig1_study_design_cards.*
+accfile_*.pdf
+*.out
+*.spl
+
+# Word lock files
+~$*.docx
+
+
+# Paper generation, manuscript and graphical-abstract files (kept local only)
+/PAPER_DRAFT.md
+/PAPER_DRAFT.pre_trim.md
+/manuscript.tex
+/manuscript.pdf
+/supplementary.tex
+/supplementary.pdf
+/*.docx
+/refs.bib
+/Graphical_Abstract*
+/src/refs.py
+/src/make_*.py
+/src/check_consistency.py
+/src/check_pdf.py
+/src/audit_text.py
+/src/figstyle.py
+/src/figure_redesign.py
+/src/make_study_svg.py
+/src/make_docx.py
+/src/make_latex.py
+/src/make_supplementary.py
+/src/make_graphical_abstract.py
+/src/_apply_edits*.py
+/src/_trim_figs.py

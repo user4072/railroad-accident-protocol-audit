@@ -1,0 +1,153 @@
+{
+  "skeleton": [
+    [
+      "WEATHER",
+      "VISIBLTY"
+    ],
+    [
+      "VISIBLTY",
+      "TRNSPD"
+    ],
+    [
+      "TRNSPD",
+      "SEVERITY"
+    ],
+    [
+      "TRKCLAS",
+      "TRNSPD"
+    ],
+    [
+      "TRKDNSTY",
+      "TRKCLAS"
+    ],
+    [
+      "TEMP",
+      "WEATHER"
+    ],
+    [
+      "TONS",
+      "TRNSPD"
+    ],
+    [
+      "SIGNAL",
+      "SEVERITY"
+    ],
+    [
+      "MOPERA",
+      "SEVERITY"
+    ],
+    [
+      "MONTH",
+      "WEATHER"
+    ],
+    [
+      "Latitude",
+      "SEVERITY"
+    ],
+    [
+      "TYPEQ",
+      "TONS"
+    ]
+  ],
+  "top_abs_corr_train": [
+    {
+      "a": "TEMP",
+      "b": "Latitude",
+      "r": 0.359
+    },
+    {
+      "a": "MONTH",
+      "b": "TEMP",
+      "r": 0.179
+    },
+    {
+      "a": "TRNSPD",
+      "b": "TONS",
+      "r": 0.172
+    },
+    {
+      "a": "TONS",
+      "b": "Longitud",
+      "r": 0.109
+    },
+    {
+      "a": "Latitude",
+      "b": "Longitud",
+      "r": 0.069
+    },
+    {
+      "a": "TIMEMIN",
+      "b": "TRNSPD",
+      "r": 0.048
+    },
+    {
+      "a": "TEMP",
+      "b": "Longitud",
+      "r": 0.035
+    },
+    {
+      "a": "TIMEMIN",
+      "b": "TRKDNSTY",
+      "r": 0.033
+    },
+    {
+      "a": "TRNSPD",
+      "b": "Longitud",
+      "r": 0.033
+    },
+    {
+      "a": "TONS",
+      "b": "TRKDNSTY",
+      "r": 0.025
+    },
+    {
+      "a": "TIMEMIN",
+      "b": "TONS",
+      "r": 0.022
+    },
+    {
+      "a": "TIMEHR",
+      "b": "TIMEMIN",
+      "r": 0.021
+    },
+    {
+      "a": "TIMEHR",
+      "b": "TONS",
+      "r": 0.017
+    },
+    {
+      "a": "TEMP",
+      "b": "TONS",
+      "r": 0.016
+    },
+    {
+      "a": "MONTH",
+      "b": "DAY",
+      "r": 0.014
+    }
+  ],
+  "counterfactuals": [
+    {
+      "name": "track_upgrade",
+      "do": {
+        "TRKCLAS": "4"
+      },
+      "desc": "Same accident context on higher track class: recompute severity risk."
+    },
+    {
+      "name": "speed_reduction",
+      "do": {
+        "TRNSPD": "-20%"
+      },
+      "desc": "Reduce speed 20%: effect on High-severity probability."
+    },
+    {
+      "name": "signal_protection",
+      "do": {
+        "SIGNAL": "1"
+      },
+      "desc": "Set signaled territory: effect on severity."
+    }
+  ],
+  "note": "Full PC/NOTEARS learning is the next step; this skeleton already constrains GNN attention and defines counterfactual eval."
+}

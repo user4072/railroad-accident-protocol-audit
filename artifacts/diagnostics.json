@@ -1,0 +1,98 @@
+{
+  "dup_same_key": 7953,
+  "dup_same_narrative": 7510,
+  "cause_sparse_logreg_per_year": {
+    "2019": {
+      "n": 2754,
+      "acc": 0.778,
+      "macroF1": 0.669
+    },
+    "2020": {
+      "n": 2315,
+      "acc": 0.757,
+      "macroF1": 0.651
+    },
+    "2021": {
+      "n": 2340,
+      "acc": 0.759,
+      "macroF1": 0.589
+    },
+    "2022": {
+      "n": 2430,
+      "acc": 0.767,
+      "macroF1": 0.591
+    },
+    "2023": {
+      "n": 2753,
+      "acc": 0.777,
+      "macroF1": 0.63
+    },
+    "2024": {
+      "n": 1961,
+      "acc": 0.768,
+      "macroF1": 0.623
+    }
+  },
+  "cause_per_class_F1_test": {
+    "E": 0.536,
+    "H": 0.836,
+    "M": 0.777,
+    "S": 0.167,
+    "T": 0.742
+  },
+  "top40_coef_mass_share": 0.0263,
+  "top40_terms": [
+    "rail",
+    "broken rail",
+    "derailed",
+    "wide",
+    "crossing",
+    "struck",
+    "vehicle",
+    "ran",
+    "shoved",
+    "retarder",
+    "humping",
+    "driver",
+    "broken",
+    "lined",
+    "flange",
+    "journal",
+    "trailer",
+    "failed",
+    "excessive",
+    "wheel",
+    "run",
+    "kicked",
+    "gage",
+    "tree",
+    "switch point",
+    "caught",
+    "bowl",
+    "power switch",
+    "gauge",
+    "bearing",
+    "winds",
+    "rail broke",
+    "wind",
+    "tread",
+    "drawbar",
+    "broke",
+    "switching",
+    "brake",
+    "control",
+    "door"
+  ],
+  "distinct_cause_codes_per_group_train": {
+    "E": 117,
+    "H": 103,
+    "M": 42,
+    "S": 17,
+    "T": 65
+  },
+  "cause_sparse_logreg_overall_test": {
+    "acc": 0.7682,
+    "macroF1": 0.6115,
+    "protocol": "TF-IDF(1,2)-logreg C=1.0, train 2012-18, test 2021-24, Unknown excluded"
+  }
+}

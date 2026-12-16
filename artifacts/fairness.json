@@ -1,0 +1,70 @@
+{
+  "top_railroads": [
+    "UP",
+    "BNSF",
+    "CSX",
+    "NS"
+  ],
+  "slices": {
+    "UP": {
+      "n": 2519,
+      "sev_acc": 0.5597,
+      "sev_macroF1": 0.433,
+      "actual_high_rate": 0.162,
+      "pred_high_rate": 0.0937,
+      "cause_n": 2519,
+      "cause_acc": 0.7344,
+      "cause_macroF1": 0.5929,
+      "obs_high_rate": 0.162
+    },
+    "BNSF": {
+      "n": 1531,
+      "sev_acc": 0.5617,
+      "sev_macroF1": 0.4522,
+      "actual_high_rate": 0.2103,
+      "pred_high_rate": 0.145,
+      "cause_n": 1531,
+      "cause_acc": 0.8883,
+      "cause_macroF1": 0.7964,
+      "obs_high_rate": 0.2103
+    },
+    "CSX": {
+      "n": 1163,
+      "sev_acc": 0.546,
+      "sev_macroF1": 0.3831,
+      "actual_high_rate": 0.1195,
+      "pred_high_rate": 0.0825,
+      "cause_n": 1163,
+      "cause_acc": 0.7601,
+      "cause_macroF1": 0.6007,
+      "obs_high_rate": 0.1195
+    },
+    "NS": {
+      "n": 1419,
+      "sev_acc": 0.6335,
+      "sev_macroF1": 0.4051,
+      "actual_high_rate": 0.1128,
+      "pred_high_rate": 0.0655,
+      "cause_n": 1419,
+      "cause_acc": 0.704,
+      "cause_macroF1": 0.515,
+      "obs_high_rate": 0.1128
+    },
+    "OTHER": {
+      "n": 2853,
+      "sev_acc": 0.5822,
+      "sev_macroF1": 0.4855,
+      "actual_high_rate": 0.1917,
+      "pred_high_rate": 0.1668,
+      "cause_n": 2852,
+      "cause_acc": 0.7689,
+      "cause_macroF1": 0.5669,
+      "obs_high_rate": 0.1917
+    }
+  },
+  "gaps": {
+    "sev_F1_maxmin": 0.1024,
+    "cause_acc_maxmin": 0.1843,
+    "pred_high_maxmin": 0.1013
+  }
+}
